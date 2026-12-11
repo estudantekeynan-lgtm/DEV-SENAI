@@ -29,7 +29,7 @@ function AtualizarMaquina (id,dadosAtualizados) {
     }
 
     // Trava para impedir a alteração do identificador.
-    // Atenção: o código verifica "ID" maiúsculo, mas o teste usa "id" minúsculo.
+    
     if('ID' in dadosAtualizados && dadosAtualizados.id !== id){
         console.warn("[SEGURANCA] Tentativa de alterar id Bloqueada. O ID original foi mantido")
         delete dadosAtualizados.id; // Remove o novo ID antes de mesclar.
@@ -43,15 +43,15 @@ function AtualizarMaquina (id,dadosAtualizados) {
     };
     salvarMaquinas(maquinas); // Grava a lista atualizada.
     console.log(`[SUCESSO] Maquina ID ${id} atualizado com sucesso `),
-    maquinas [indice]; // Esta expressão não imprime nem retorna o objeto.
-    return true // Informa sucesso.
+    maquinas [indice]; 
+    return true 
 }
 
 // Testa a atualização da máquina de ID 3.
 console.log("Teste de atualizacao seguro")
 AtualizarMaquina(3, {
     setor: "Estampagem Pesada",
-    // Status maiúsculo é diferente de status minúsculo em JavaScript.
+  
     Status: "manutencao",
     id : 888
 });

@@ -33,7 +33,7 @@ function atualizarStatus (id,novoStatus){
     salvarMaquinas(maquinas) // Grava a alteração no disco.
     console.log(`[Sucesso] maquina ID ${id} alterada: '${statusAnterior}'
         -> '${novoStatus}'`); // Mostra antes e depois.
-    return true // Informa sucesso.
+    return true // Mostra sucesso.
 }
 
 // Executa um teste: altera o status da máquina de ID 5.

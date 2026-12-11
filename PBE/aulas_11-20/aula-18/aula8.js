@@ -34,7 +34,7 @@ function removerMaquinas(id) {
     }
 
     // splice remove 1 item a partir do índice encontrado.
-    // A desestruturação captura o registro que foi removido.
+    
     const [maquinaRemovida] = maquinas.splice(indice, 1);
     salvarMaquinas(maquinas); // Salva a lista sem o registro removido.
 

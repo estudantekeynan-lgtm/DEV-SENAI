@@ -23,7 +23,6 @@ const dadosIniciais = [
 ]
 
 // A chamada está comentada, portanto não é executada.
-// Se descomentada, substituirá maquinas.json pelos dados iniciais.
 // salvarMaquinas(dadosIniciais);
 
 // Exporta a função para outros arquivos.

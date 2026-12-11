@@ -10,17 +10,17 @@ const lista = path.join(__dirname, 'maquinas.json');
 
 // Lê o JSON e retorna um array JavaScript.
 function carregarDados() {
-    if (!fs.existsSync(lista)) { // Se o arquivo não existe...
-        return []; // ...retorna uma lista vazia.
+    if (!fs.existsSync(lista)) { // Se o arquivo não existe
+        return []; // retorna uma lista vazia.
     }
     const texto = fs.readFileSync(lista, 'utf-8'); // Lê o arquivo como texto.
-    if (!texto.trim()) { // Se o texto estiver vazio...
-        return []; // ...não há máquinas para carregar.
+    if (!texto.trim()) { // Se o texto estiver vazio
+        return []; // não há máquinas para carregar.
     }
     return JSON.parse(texto); // Converte JSON em dados JavaScript.
 }
 
-// Adiciona uma máquina somente quando seu ID ainda não existe.
+// Adiciona uma máquina quando seu ID ainda não existe.
 function adicionarMaquinaComValidacao(novaMaquina) {
     const maquinas = carregarDados(); // Carrega a lista atual.
 
