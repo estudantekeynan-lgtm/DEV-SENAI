@@ -17,11 +17,5 @@
     "setor": "Estampagem Pesada",
     "status": "operacional",
     "Status": "manutencao"
-  },
-  {
-    "id": 5,
-    "nome": "Guilhotina",
-    "setor": "Hidraulica",
-    "status": "operacional"
   }
 ]
