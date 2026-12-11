@@ -9,12 +9,19 @@
     "id": 2,
     "nome": "Fresadora Ferramenteira",
     "setor": "Usinagem",
-    "status": "manutecao"
+    "status": "operacional"
   },
   {
-    "id": 3,
+    "id": 888,
     "nome": "Prensa 50T",
-    "setor": "Estamparia",
+    "setor": "Estampagem Pesada",
+    "status": "operacional",
+    "Status": "manutencao"
+  },
+  {
+    "id": 5,
+    "nome": "Guilhotina",
+    "setor": "Hidraulica",
     "status": "operacional"
   }
 ]

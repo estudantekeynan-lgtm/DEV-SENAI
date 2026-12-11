@@ -18,7 +18,7 @@ function salvarMaquinas(maquinas) {
     ]
 
 // Chamar a função:
-salvarMaquinas(dadosIniciais);
+// salvarMaquinas(dadosIniciais);
 
 module.exports = {
     salvarMaquinas
