@@ -41,7 +41,7 @@ function removerMaquinas(id) {
     console.log(
         `[SUCESSO] Maquina '${maquinaRemovida.nome}' (ID: ${maquinaRemovida.id}) foi excluida`
     );
-    return true; // Informa que a exclusão foi concluída.
+    return true; // Informa que a exclusão foi concluída..
 }
 
 // Executa o teste de exclusão da máquina de ID 5.

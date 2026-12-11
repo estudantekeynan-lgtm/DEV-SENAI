@@ -17,7 +17,7 @@ function carregarDados() {
             // Sem arquivo, o programa começa com uma lista vazia.
             return [];
         }
-        // Lê o arquivo como texto usando a codificação UTF-8.
+        // Lê o arquivo como texto usando UTF-8.
         const texto  = fs.readFileSync(CAMINHO_ARQUIVO, 'utf-8');
 
         // trim remove espaços; 
